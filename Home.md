@@ -214,7 +214,7 @@ As configurações principais ficam nos seguintes arquivos:
 
 ```bash
 cd %userprofile%\Desktop && mkdir Base-Typescript-Development && cd Base-Typescript-Development
-``` ( Continue com o CMD aberto! )
+`` ( Continue com o CMD aberto! )
 
 > Após fazer isso e obter sucesso, clique <a href="https://raw.githack.com/lipedevv/BaseTS-IR/main/development.js" download>aqui</a> para fazer o download do script de IR (Instalação Rápida), salve o na pasta que criamos em sua Área De Trabalho, logo execute o resto dos comandos.
 
