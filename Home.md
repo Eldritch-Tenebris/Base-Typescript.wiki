@@ -200,4 +200,4 @@ As configurações principais ficam nos seguintes arquivos:
 
 ## Opção 1 (Windows - Desenvolvimento):
 
-> Clique <a href="https://raw.githubusercontent.com/Eldritch-Tenebris/Base-Typescript/main/src/discord/index.ts" download>aqui</a>  para baixar o arquivo .bat para instalar 
+> Clique <a href="https://raw.githubusercontent.com/Eldritch-Tenebris/Base-Typescript/main/installation/option1/setup.bat" download>aqui</a> para baixar o arquivo .bat para instalar.
