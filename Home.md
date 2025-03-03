@@ -198,6 +198,10 @@ As configurações principais ficam nos seguintes arquivos:
 
 # Instalação
 
-## Opção 1 (Windows - Desenvolvimento):
+## Opção 1 (Windows - Desenvolvimento): <a href="https://www.microsoft.com/en-us/windows" target="_blank">
+  <img src="https://img.shields.io/badge/Windows%2010-%230078D4?style=flat-square" alt="Windows 10" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Windows_logo_%28black%29.svg/1024px-Windows_logo_%28black%29.svg.png" alt="Windows Logo" style="height:20px;vertical-align:middle;"/>
+</a>
+
 
 > Clique <a href="https://raw.githubusercontent.com/Eldritch-Tenebris/Base-Typescript/main/installation/option1/setup.bat" download>aqui</a> para baixar o arquivo .bat para instalar.
