@@ -220,7 +220,7 @@ cd %userprofile%\Desktop && mkdir Base-Typescript-Development && cd Base-Typescr
 
 ```bash
 node development.js
-```
+``
 
 > Pronto agora use as setas ↑ ↓  para navegar entre as opções dispostas no script!
 
