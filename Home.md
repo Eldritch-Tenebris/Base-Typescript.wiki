@@ -198,7 +198,7 @@ As configurações principais ficam nos seguintes arquivos:
 
 # Instalação
 
-## <img src="https://img.shields.io/badge/Windows-Desenvolvimento-0078D6?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iIzAwNzhENiIgZD0iTTEgM3Y4aDEwVjJMMSAzem0xMi0xdjloMTBWMWwtMTAgMXpNMSAxM3Y4bDEwIDF2LTlIMXptMTIgMHY5bDEwIDF2LTEwSDEzeiIvPgo8L3N2Zz4= " alt="Base-Typescript"> Opção 1 (Windows - Desenvolvimento):
+## <img src="https://img.shields.io/badge/Windows-Desenvolvimento-0078D6?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iIzAwNzhENiIgZD0iTTEgM3Y4aDEwVjJMMSAzem0xMi0xdjloMTBWMWwtMTAgMXpNMSAxM3Y4bDEwIDF2LTlIMXptMTIgMHY5bDEwIDF2LTEwSDEzeiIvPgo8L3N2Zz4= " alt="Base-Typescript"> Opção 1 (Windows):
 
 
 ### Requisitos: 
@@ -225,4 +225,31 @@ node development.js
 
 > Pronto agora use as setas ↑ ↓  para navegar entre as opções dispostas no script!
 
+
+## <img src="https://img.shields.io/badge/Windows-Desenvolvimento-0078D6?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iIzAwNzhENiIgZD0iTTEgM3Y4aDEwVjJMMSAzem0xMi0xdjloMTBWMWwtMTAgMXpNMSAxM3Y4bDEwIDF2LTlIMXptMTIgMHY5bDEwIDF2LTEwSDEzeiIvPgo8L3N2Zz4= " alt="Base-Typescript"> Opção 1 (Linux):
+
+
+### Requisitos: 
+
+- GitHub instalado;
+- Node.js instalado;
+- NPM instalado;
+- Sistema Linux .
+
+### Passo a passo:
+
+> Abra seu acesso ssh e execute o seguinte comando. 
+
+```bash
+cd /root && mkdir Base-Typescript-Development && cd Base-Typescript-Development
+``` 
+( Continue com o acesso SSH aberto aberto! )
+
+> Após fazer isso e obter sucesso, abra seu acesso SMTP e clique <a href="https://raw.githack.com/lipedevv/BaseTS-IR/main/development.js" download>aqui</a> para fazer o download do script de IR (Instalação Rápida), salve o na pasta que criamos no root, logo execute o resto dos comandos.
+
+```bash
+node development.js
+```
+
+> Pronto agora use as setas ↑ ↓  para navegar entre as opções dispostas no script!
 
