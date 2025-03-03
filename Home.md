@@ -207,3 +207,11 @@ As configurações principais ficam nos seguintes arquivos:
 - Node.js instalado;
 - NPM instalado;
 - Sistema Windows-10+ .
+
+### Passo a passo:
+
+> Abra seu cmd e execute os seguintes comandos.
+
+```bash
+cd %userprofile%\Desktop && mkdir Base-Typescript-Development && cd Base-Typescript-Development
+```
