@@ -195,3 +195,9 @@ As configurações principais ficam nos seguintes arquivos:
 - [Discord.js Docs](https://discord.js.org/)
 - [TypeScript Docs](https://www.typescriptlang.org/)
 - [MongoDB Docs](https://www.mongodb.com/docs/)
+
+# Instalação
+
+## Opção 1 (Windows - Desenvolvimento):
+
+> Clique <a href="https://raw.githubusercontent.com/Eldritch-Tenebris/Base-Typescript/main/src/discord/index.ts" download>aqui</a>  para baixar o arquivo .bat para instalar 
