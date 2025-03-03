@@ -226,7 +226,7 @@ node development.js
 > Pronto agora use as setas ↑ ↓  para navegar entre as opções dispostas no script!
 
 
-## <img src="https://img.shields.io/badge/Windows-Desenvolvimento-0078D6?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iIzAwNzhENiIgZD0iTTEgM3Y4aDEwVjJMMSAzem0xMi0xdjloMTBWMWwtMTAgMXpNMSAxM3Y4bDEwIDF2LTlIMXptMTIgMHY5bDEwIDF2LTEwSDEzeiIvPgo8L3N2Zz4= " alt="Base-Typescript"> Opção 1 (Linux):
+## <img src="https://img.shields.io/badge/Linux-0078D6?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iIzAwNzhENiIgZD0iTTEgM3Y4aDEwVjJMMSAzem0xMi0xdjloMTBWMWwtMTAgMXpNMSAxM3Y4bDEwIDF2LTlIMXptMTIgMHY5bDEwIDF2LTEwSDEzeiIvPgo8L3N2Zz4= " alt="Base-Typescript"> Opção 2 (Linux):
 
 
 ### Requisitos: 
